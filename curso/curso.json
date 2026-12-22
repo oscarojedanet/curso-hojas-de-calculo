@@ -1,0 +1,14 @@
+{
+  "slug": "hojas_de_calculo",
+  "nombre": "Hojas de cálculo con Claude",
+  "se_abre": "2027-01-01",
+  "acceso": "gratis",
+  "lecciones": [
+    { "orden": 1, "titulo": "Qué tiene que decirte tu hoja", "archivo": "leccion1.md" },
+    { "orden": 2, "titulo": "Los apuntes por un lado, las cuentas por otro", "archivo": "leccion2.md" },
+    { "orden": 3, "titulo": "Un mes que ya conoces", "archivo": "leccion3.md" },
+    { "orden": 4, "titulo": "Errores y cambios, de uno en uno", "archivo": "leccion4.md" },
+    { "orden": 5, "titulo": "Tu mes de verdad", "archivo": "leccion5.md" },
+    { "orden": 6, "titulo": "Lo que viene después", "archivo": "leccion6.md" }
+  ]
+}
