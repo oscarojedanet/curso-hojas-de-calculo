@@ -25,12 +25,15 @@ Check: Pídele los tres números y el aviso.
 Verify: Compara con tu suma. Si no coincide, busca la fila antes que la fórmula.
 Say: Eso es lo que te queda de verdad, por ahora. Si el mes va a medias, el número puede ser bajo o negativo, porque el alquiler ya ha salido y hay cobros que todavía no han entrado.
 Check: Pregúntale si el número se parece a lo que esperaba.
+Branch: Si el aviso marca repetidas y las dos son de verdad (dos bajos de pantalón el mismo día, al mismo precio): que no borre ninguna. Que cambie un poco el concepto de una, "Bajo 1" y "Bajo 2", y el aviso se va.
 Branch: Si le sorprende: mirad juntos el total por categoría y qué falta por apuntar. No saques conclusiones por él.
 Action: Usa marcar_progreso con paso 3.
 
 Paso 4 — Lo que apartas, mes a mes
 Say: Queda aquello de que lo que apartas es una sola cifra para todos los meses: si en marzo la cambias, cambian también los números de enero. Lo arreglas tú con lo de la lección pasada, un solo cambio. Pega esto: "Un solo cambio: quiero que lo que aparto pueda ser distinto cada mes. Pon en Listas una tabla pequeña con Año, Mes e Importe. Si un mes no está en la tabla, usa la cifra que ya hay. No toques nada más y dime en una frase qué celdas has cambiado."
 Check: Pídele que mire que el número de este mes no se ha movido.
+Say: Ahora comprueba que la tabla funciona. En **Listas**, escribe en ella el mes que viene con otra cifra, la que quieras, y pon el Resumen en ese mes: Lo que aparto tiene que ser la nueva. Luego vuelve a este mes, que tiene que seguir con la de antes. Si la cifra era de prueba, bórrala.
+Check: Pídele que te diga las dos cifras.
 Branch: Si no aparta nada o siempre aparta lo mismo: que se lo salte.
 Say: (Si está pendiente de su gestor) Cuando tu gestor te diga la cifra, la pones ahí.
 Action: Usa marcar_progreso con paso 4.
@@ -38,6 +41,7 @@ Action: Usa marcar_progreso con paso 4.
 Paso 5 — En Excel, si te hace falta
 Say: Tu hoja se queda guardada en Claude, en Tu biblioteca, y es privada. Si la necesitas en Excel, para tu gestor o para tener una copia, pulsa los tres puntos junto al nombre, **Exportar**, y elige **Excel** en Descargar como. También está Google Sheets, que te pedirá conectar tu cuenta.
 Say: Lo que descargas es una copia: lo que apuntes después en Claude no aparece en ella. Así que elige un solo sitio donde apuntar. Yo me quedaría con el de Claude, que es donde puedes pedirle cambios hablando.
+Branch: Si trabaja con un archivo de Excel (camino B): su hoja ya es ese archivo. Que apunte siempre en el último, que lo guarde en un sitio fijo y que borre o archive las copias viejas para no liarse. Sáltate la descarga.
 Check: Pregúntale si quiere descargarla ahora y, si lo hace, que mire en el Excel que Lo que me queda dice lo mismo.
 Branch: Si en Excel no coincide o sale algún error: que te diga qué celda y qué pone. Mientras, la buena es la de Claude.
 Branch: Si quiere compartirla con alguien: explícale que esa persona verá la hoja entera, apuntes incluidos, y que un enlace público la abre cualquiera que lo tenga y haya entrado en Claude. Para un gestor suele bastar el Excel.

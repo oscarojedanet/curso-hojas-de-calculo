@@ -1,7 +1,7 @@
 {
   "slug": "hojas_de_calculo",
   "nombre": "Hojas de cálculo con Claude",
-  "se_abre": "2027-01-01",
+  "se_abre": "2026-12-15",
   "acceso": "gratis",
   "lecciones": [
     { "orden": 1, "titulo": "Qué tiene que decirte tu hoja", "archivo": "leccion1.md" },

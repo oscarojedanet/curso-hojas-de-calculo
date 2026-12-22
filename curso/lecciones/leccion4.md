@@ -15,7 +15,7 @@ Say: Para la hoja, "35 euros" no es un número, es una palabra, así que no la s
 Say: Vuelve a **Apuntes** y cambia "35 euros" por 35. El símbolo del euro lo pone la hoja.
 Check: Pídele el nuevo número de Ingresos.
 Verify: Debe haber subido justo ese importe, y el aviso debe haberse ido.
-Branch: Si el total sube con "35 euros" escrito o el importe se convierte solo: mejor para él, su hoja lo entiende. Que borre el importe y deje la celda vacía, y mirad el aviso con eso.
+Branch: Si el total sube con "35 euros" escrito o el importe se convierte solo: mejor para él, su hoja lo entiende. Que borre el importe y deje la celda vacía, y mirad el aviso con eso. Después, que escriba 35 y mire que Ingresos sube justo eso.
 Action: Usa marcar_progreso con paso 1.
 
 Paso 2 — Un error que no ve
@@ -36,6 +36,7 @@ Check: Pídele que te copie la frase de Claude y te diga si los totales siguen i
 Verify: Los totales no se han movido y hay al menos una repetida. Si marca 2 habiendo una de más, explícale que cuenta las dos filas iguales.
 Branch: Si la barra o el aviso principal sigue diciendo que todo está en orden: es que Claude ha hecho justo lo que le pedimos y nada más. Dale el segundo cambio: "Otro cambio, solo este: que el aviso principal del Resumen tenga en cuenta también las filas repetidas, para que no diga que todo está en orden cuando hay alguna. No toques nada más."
 Branch: Si algo que no debía ha cambiado: que pulse **Deshacer** en la tarjeta que sale en la hoja, y vuelve a pedirlo diciendo qué se ha movido.
+Branch: Si trabaja con un archivo de Excel (camino B): antes de pedir el cambio, que guarde una copia del archivo con otro nombre. Para volver atrás, abre esa copia.
 Action: Usa marcar_progreso con paso 3.
 
 Paso 4 — Volver atrás
@@ -43,6 +44,7 @@ Say: Quita la fila repetida: en **Apuntes**, pulsa con el botón derecho encima 
 Check: Pídele que mire el Resumen y te diga los tres números y el aviso.
 Verify: Los del mes de prueba más la fila que añadió bien en el paso 1. Si coinciden, los cambios de hoy no han roto nada.
 Say: Y si un día se rompe algo y ya no sale el botón de deshacer, pulsa los tres puntos junto al nombre de la hoja y entra en **Historial de versiones**: es como tener una foto de cada momento. Si vuelves a una anterior, se quita también lo que hiciste después, así que mira la hora.
+Branch: Si trabaja con un archivo de Excel: no tiene ese historial; su foto es la copia que guarda antes de cada cambio.
 Action: Usa marcar_progreso con paso 4.
 
 Paso 5 — Lo que te llevas
