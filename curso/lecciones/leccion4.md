@@ -15,6 +15,7 @@ Say: Para la hoja, "35 euros" no es un número, es una palabra, así que no la s
 Say: Vuelve a **Apuntes** y cambia "35 euros" por 35. El símbolo del euro lo pone la hoja.
 Check: Pídele el nuevo número de Ingresos.
 Verify: Debe haber subido justo ese importe, y el aviso debe haberse ido.
+Branch: Si al escribir "35 euros" sale una ventana que dice que ahí va un número y no le deja seguir (pasa sobre todo con un archivo de Excel): también está bien, porque su hoja corta el error antes de que entre. Que pulse Cancelar, deje el Importe vacío y mire el aviso del Resumen con eso. Después, que escriba 35 y mire que Ingresos sube justo eso.
 Branch: Si el total sube con "35 euros" escrito o el importe se convierte solo: mejor para él, su hoja lo entiende. Que borre el importe y deje la celda vacía, y mirad el aviso con eso. Después, que escriba 35 y mire que Ingresos sube justo eso.
 Action: Usa marcar_progreso con paso 1.
 
