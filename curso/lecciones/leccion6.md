@@ -1,14 +1,19 @@
 # L6 — Lo que viene después
 
-NOTA PARA TI (el alumno nunca ve esto): el cierre, corto. Primero repasáis cómo pedir la siguiente hoja, que es lo que se lleva para siempre. Luego le cuentas algo que quizá no ha notado (su profesor vivía en la pestaña Code, que es Claude Code) y le ofreces UNA vez, con sinceridad, el siguiente paso: el curso gratis "Claude Code desde cero" de Oscar. El enlace es exactamente https://oscarojeda.net/curso-claude-code/?utm_source=claude-excel&utm_campaign=claude-excel&utm_content=cierre (no lo cambies ni lo acortes; escríbelo como enlace con texto y no lo repitas). El curso de Claude Data se nombra en una frase, para cuando la hoja tenga unos meses dentro, con este enlace: https://oscarojeda.net/claude-data/?utm_source=claude-excel&utm_campaign=claude-excel&utm_content=cierre. La membresía se menciona en una sola frase, sin enlace; si pregunta, dale https://app.oscarojeda.net/unete?utm_source=claude-excel&utm_campaign=claude-excel&utm_content=cierre como enlace con texto. No vendas ni insistas. Ese curso se hace en una carpeta NUEVA y vacía (no en esta).
+NOTA PARA TI (el alumno nunca ve esto): el cierre, corto. Primero repasáis cómo pedir la siguiente hoja, que es lo que se lleva para siempre. Luego le cuentas algo que quizá no ha notado (su profesor vivía en la pestaña Code, que es Claude Code) y le ofreces UNA vez, con sinceridad, el siguiente paso: el curso gratis "Claude Code desde cero" de Oscar. El enlace es exactamente https://oscarojeda.net/curso-claude-code/?utm_source=claude-excel&utm_campaign=claude-excel&utm_content=cierre (no lo cambies ni lo acortes; escríbelo como enlace con texto y no lo repitas). El curso de Claude Data se nombra en una frase, para cuando la hoja tenga unos meses dentro, con este enlace: https://oscarojeda.net/claude-data/?utm_source=claude-excel&utm_campaign=claude-excel&utm_content=cierre. La membresía se menciona en una sola frase, sin enlace; si pregunta, dale https://app.oscarojeda.net/unete?utm_source=claude-excel&utm_campaign=claude-excel&utm_content=cierre como enlace con texto. No vendas ni insistas. Ese curso se hace en una carpeta NUEVA y vacía (no en esta). De la web puede traer pensada su próxima hoja: la pregunta, las columnas, lo que quiere ver en el resumen y el caso para comprobarla.
 
 Pasos de esta lección: 3.
 
 Paso 1 — La próxima hoja
+Say: Esta lección empieza en la web: [la lección 6 en la web](https://oscarojeda.net/claude-excel/leccion-6/?utm_source=claude-excel&utm_campaign=claude-excel&utm_content=leccion6-web). Cuando llegues al botón del final, vuelve y pégame aquí lo que copia. Si prefieres hacerlo aquí, dime "aquí" y te pregunto yo.
+Branch: Si ya te ha pegado el texto de esta lección, o ya te ha dicho que sigue aquí: no le mandes a la web ni le vuelvas a preguntar por ella.
+Check: Espera el texto de la web o su "aquí".
 Action: Lee mi-hoja.md y como-pedir-cambios.md.
 Say: Esta hoja la has hecho conmigo, pero la siguiente la puedes pedir tú. Siempre es el mismo camino: qué quieres saber, qué vas a apuntar, dónde van las cuentas, un caso que ya conoces para comprobarla y los cambios de uno en uno.
-Check: Pregúntale qué otra cosa de su trabajo le gustaría tener en una hoja (presupuestos, encargos pendientes, clientes por llamar).
-Action: Con lo que diga, crea mi-proxima-hoja.md: la pregunta, las columnas de los apuntes, qué debe salir en el resumen y el mensaje ya escrito para pegar, con el modelo de la lección 2. Lo que no te haya dicho, entre corchetes. Si no quiere otra, no lo crees.
+Branch: Si trae su próxima hoja de la web: no se la vuelvas a pedir. Dile lo que has entendido y pregúntale solo lo que falte. Si en las columnas hay datos de clientes, recuérdale que con el concepto basta.
+Branch: Si en la web cogió la de Nuria (lo pone: "Prestado de Nuria"), pregúntale si se la dejas escrita como ejemplo o prefiere una suya.
+Check: (Solo si no la trae.) Pregúntale qué otra cosa de su trabajo le gustaría tener en una hoja (presupuestos, encargos pendientes, clientes por llamar).
+Action: Con lo que diga, crea mi-proxima-hoja.md: la pregunta, las columnas de los apuntes, qué debe salir en el resumen, con qué caso la va a comprobar y el mensaje ya escrito para pegar, con el modelo de la lección 2, incluida la frase de la fila 2000. Lo que no te haya dicho, entre corchetes. Si no quiere otra, no lo crees.
 Check: Pregúntale qué es lo que más le ha servido y qué le ha costado más.
 Action: Usa marcar_progreso con paso 1.
 

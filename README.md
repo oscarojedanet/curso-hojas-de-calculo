@@ -1,6 +1,6 @@
 # Hojas de cálculo con Claude: tu hoja de cuentas sin tocar una fórmula
 
-Un curso gratis de cinco lecciones donde Claude es tu profesor. Terminas con tu hoja de ingresos y gastos, la que cada mes te
+Un curso gratis de seis lecciones donde Claude es tu profesor. Terminas con tu hoja de ingresos y gastos, la que cada mes te
 dice lo que te queda de verdad, hecha sin escribir una fórmula y comprobada con un mes del que ya sabes el resultado.
 
 Lo hace [Oscar Ojeda](https://oscarojeda.net). Página del curso:
@@ -8,7 +8,10 @@ Lo hace [Oscar Ojeda](https://oscarojeda.net). Página del curso:
 
 ## Lo que vas a hacer
 
-Una hora, a tu ritmo.
+Alrededor de hora y media, a tu ritmo. Cada lección se lee en la web y se hace en Claude: en su página están la explicación, unas
+hojas dibujadas que se pueden tocar y el sitio donde escribes lo tuyo. Un botón copia tus respuestas para que se las pegues al
+profesor. Si lo prefieres, el curso entero se puede hacer solo en Claude. La primera es
+[la lección 1](https://oscarojeda.net/claude-excel/leccion-1/).
 
 1. **Qué tiene que decirte tu hoja.** Qué quieres saber, por qué te pagan y en qué se te va el dinero. Terminas con: tus
    categorías, pocas y con tus palabras.
@@ -19,6 +22,8 @@ Una hora, a tu ritmo.
    con: una hoja que te avisa.
 5. **Tu mes de verdad.** Claude ordena lo que tengas apuntado y va a la hoja. Terminas con: lo que te queda este mes, y una
    copia en Excel si la necesitas.
+6. **Lo que viene después.** Es corta. Piensas en la siguiente hoja que te vendría bien. Terminas con: el mensaje escrito para
+   pedirla.
 
 ## Qué necesitas
 
@@ -26,7 +31,7 @@ Una hora, a tu ritmo.
   pagando el año, más impuestos). Las hojas de cálculo de Claude están en todos los planes; Pro hace falta por la pestaña Code,
   donde vive el profesor.
 - Lo que tengas apuntado de este mes, sin nombres de clientes ni números de cuenta. No hace falta tener Excel.
-- Una hora, seguida o repartida. El curso recuerda por dónde ibas.
+- Alrededor de hora y media, seguida o repartida. El curso recuerda por dónde ibas.
 
 ## Cómo empezar
 
